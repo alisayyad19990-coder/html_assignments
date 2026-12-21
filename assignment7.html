@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lamborghini</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #000000;
+            color: white;
+        }
+
+        header {
+            background-color: #111;
+            color: #d6ff00;
+            text-align: center;
+            padding: 35px;
+        }
+
+        nav {
+            background-color: #222;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: #d6ff00;
+            text-decoration: none;
+            margin: 15px;
+        }
+
+        nav a:hover {
+            color: white;
+        }
+
+        section {
+            background-color: white;
+            color: black;
+            margin: 25px;
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        h2 {
+            color: #638000;
+            margin-bottom: 20px;
+        }
+
+        article {
+            margin-bottom: 20px;
+        }
+
+        img {
+            margin: 10px;
+            border-radius: 8px;
+            max-width: 100%;
+        }
+
+        aside {
+            background-color: #eaffb3;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        li {
+            margin: 10px 25px;
+        }
+
+        video,
+        iframe {
+            max-width: 100%;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        input,
+        select,
+        textarea {
+            padding: 12px;
+            border: 1px solid #aaa;
+            border-radius: 5px;
+        }
+
+        button {
+            background-color: #638000;
+            color: white;
+            padding: 12px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #405500;
+        }
+
+        footer {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>LAMBORGHINI</h1>
+        <p>Expect the Unexpected</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#models">Models</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#upcoming">Upcoming</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Home Section -->
+        <section id="home">
+            <h2>Discover Lamborghini</h2>
+
+            <article>
+                <img src="https://images.unsplash.com/photo-1544636331-e26879cd4d9b?w=900" alt="Luxury Lamborghini car"
+                    width="400">
+
+                <p>
+                    Welcome to the world of Lamborghini!
+                    <br><br>
+                    Discover extraordinary supercars, powerful engines,
+                    stunning designs and advanced automotive technology.
+                    Experience the perfect combination of speed, luxury
+                    and performance.
+                </p>
+            </article>
+        </section>
+
+        <!-- Car Models -->
+        <section id="models">
+
+            <h2>Explore Our Models</h2>
+
+            <article>
+                <h3>Our Latest Supercars</h3>
+                <br>
+                <p>
+                    Lamborghini creates powerful sports cars with
+                    outstanding performance, comfort and luxury.
+                </p>
+            </article>
+
+            <article>
+                <h3>Popular Models</h3>
+
+                <ul>
+                    <li>Lamborghini Revuelto</li>
+                    <li>Lamborghini Huracan</li>
+                    <li>Lamborghini Urus</li>
+                    <li>Lamborghini Aventador</li>
+                </ul>
+            </article>
+
+            <article id="upcoming">
+                <h3>Estimated Budget</h3>
+                <p>
+                    Lamborghini vehicles are premium luxury cars.
+                    Prices generally start from several crores
+                    in the Indian market, depending on the model.
+                </p>
+            </article>
+
+            <aside>
+                <h3>Why Choose Lamborghini?</h3>
+                <ul>
+                    <li>Powerful engine performance</li>
+                    <li>Unique Italian design</li>
+                    <li>Advanced technology</li>
+                    <li>Premium luxury experience</li>
+                </ul>
+            </aside>
+
+        </section>
+
+        <!-- Image Gallery -->
+        <section id="gallery">
+
+            <h2>Lamborghini Photo Gallery</h2>
+
+            <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=500" alt="Luxury sports car"
+                width="200">
+
+            <img src="https://images.unsplash.com/photo-1544636331-e26879cd4d9b?w=500"
+                alt="Lamborghini style sports car" width="200">
+
+            <img src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c?w=500" alt="Sports car" width="200">
+
+            <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=500" alt="Luxury automobile"
+                width="200">
+
+        </section>
+
+        <!-- Video -->
+        <section>
+            <h2>Lamborghini Promotional Video</h2>
+
+            <p>Watch our luxury supercar experience.</p>
+            <br>
+
+            <iframe width="400" height="250" src="https://www.youtube.com/embed/7k9G7bVjL6E" title="Lamborghini video"
+                allowfullscreen>
+            </iframe>
+
+        </section>
+
+        <!-- Audio -->
+        <section>
+            <h2>Lamborghini Audio Experience</h2>
+
+            <audio controls>
+                <source src="lamborghini-audio.mp3" type="audio/mpeg">
+                Your browser does not support audio.
+            </audio>
+
+        </section>
+
+        <!-- Google Map -->
+        <section>
+            <h2>Find a Lamborghini Showroom</h2>
+
+            <iframe
+                src="https://maps.google.com/maps?q=Lamborghini%20showroom%20Mumbai&t=&z=10&ie=UTF8&iwloc=&output=embed"
+                width="100%" height="350">
+            </iframe>
+
+        </section>
+
+        <!-- Enquiry Form -->
+        <section id="contact">
+
+            <h2>Book Your Test Drive</h2>
+
+            <form>
+
+                <label>Full Name:</label>
+
+                <input type="text" name="fullname" placeholder="Enter your name" required pattern="[A-Za-z ]{3,50}">
+
+                <label>Email:</label>
+
+                <input type="email" name="email" placeholder="Enter your email" required>
+
+                <label>Phone Number:</label>
+
+                <input type="tel" name="phone" placeholder="10 digit mobile number" pattern="[0-9]{10}" required>
+
+                <label>Select Your Favourite Model:</label>
+
+                <select name="model" required>
+                    <option value="">Choose a model</option>
+                    <option>Revuelto</option>
+                    <option>Huracan</option>
+                    <option>Urus</option>
+                    <option>Aventador</option>
+                </select>
+
+                <p>What are you interested in?</p>
+
+                <label>
+                    <input type="radio" name="preference" value="Information" required>
+                    Get More Information
+                </label>
+
+                <label>
+                    <input type="radio" name="preference" value="Customisation">
+                    Build Your Own Lamborghini
+                </label>
+
+                <label>
+                    <input type="radio" name="preference" value="Test Drive">
+                    Book a Test Drive
+                </label>
+
+                <button type="submit">Submit Enquiry</button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>Copyright ©️ 2026 Lamborghini | All Rights Reserved</p>
+        <p>Privacy Policy | Contact Us | Legal Disclaimer</p>
+    </footer>
+
+</body>
+
+</html>
