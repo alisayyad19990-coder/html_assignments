@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            position: relative;
+            top: 400px;
+        }
+
+        .site-footer {
+            background-color: #0b132b;
+            color: #ffffff;
+            padding: 40px 20px 20px 20px;
+        }
+
+        .footer-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            gap: 30px;
+        }
+
+
+        .logo-box {
+            background-color: #1c2541;
+            padding: 20px;
+            text-align: center;
+            border-radius: 4px;
+            border: 1px dashed #ff5a5f;
+            max-width: 150px;
+            margin: 0 auto;
+        }
+
+        .logo-icon {
+            font-size: 2.5rem;
+            display: block;
+        }
+
+        .logo-text {
+            font-weight: bold;
+            letter-spacing: 2px;
+            color: #ff5a5f;
+        }
+
+        .footer-col h3 {
+            font-size: 1.1rem;
+            margin-bottom: 15px;
+            color: #ffffff;
+        }
+
+        .footer-col ul {
+            list-style: none;
+        }
+
+        .footer-col ul li {
+            margin-bottom: 8px;
+        }
+
+        .footer-col ul li a {
+            color: #b4b8c5;
+            text-decoration: none;
+            font-size: 0.9rem;
+        }
+
+        .footer-col ul li a:hover {
+            text-decoration: underline;
+        }
+
+        .footer-bottom-left,
+        .footer-bottom-right {
+            font-size: 0.85rem;
+            color: #b4b8c5;
+        }
+
+        .footer-bottom-right a {
+            color: #b4b8c5;
+            text-decoration: none;
+            margin-left: 15px;
+        }
+
+        .footer-bottom-right a:hover {
+            text-decoration: underline;
+        }
+
+
+        .footer-logo {
+            grid-area: logo;
+        }
+
+        .col-shop {
+            grid-area: shop;
+        }
+
+        .col-sell {
+            grid-area: sell;
+        }
+
+        .col-about {
+            grid-area: about;
+        }
+
+        .col-help {
+            grid-area: help;
+        }
+
+        .footer-bottom-left {
+            grid-area: b-left;
+        }
+
+        .footer-bottom-right {
+            grid-area: b-right;
+        }
+
+
+
+        .footer-container {
+            grid-template-areas:
+                "shop"
+                "sell"
+                "about"
+                "help"
+                "logo"
+                "b-left"
+                "b-right";
+            text-align: center;
+        }
+
+        .footer-bottom-left {
+            margin-top: 10px;
+        }
+
+        .footer-bottom-right a {
+            display: inline-block;
+            margin: 5px 10px;
+        }
+
+
+
+        @media (min-width: 600px) {
+            .footer-container {
+                grid-template-columns: repeat(4, 1fr);
+                grid-template-areas:
+                    "shop sell about help"
+                    "logo logo logo  logo"
+                    "b-left b-left b-right b-right";
+                text-align: left;
+            }
+
+            .logo-box {
+                margin: 0;
+            }
+
+            .footer-bottom-right {
+                text-align: right;
+            }
+
+            .footer-bottom-right a {
+                display: inline;
+                margin: 0 0 0 15px;
+            }
+        }
+
+
+
+        @media (min-width: 900px) {
+            .footer-container {
+                grid-template-columns: 1.5fr repeat(4, 1fr);
+                grid-template-areas:
+                    "logo shop sell about help"
+                    "b-left b-right b-right b-right b-right";
+                align-items: start;
+            }
+
+            .footer-bottom-left,
+            .footer-bottom-right {
+                border-top: 1px solid #1c2541;
+                padding-top: 20px;
+                margin-top: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <footer class="site-footer">
+        <div class="footer-container">
+
+
+            <div class="footer-logo">
+                <div class="logo-box">
+                    <span class="logo-icon">🪷</span>
+                    <span class="logo-text">LOGO</span>
+                </div>
+            </div>
+
+
+            <div class="footer-col col-shop">
+                <h3>Shop</h3>
+                <ul>
+                    <li><a href="#">Gift cards</a></li>
+                    <li><a href="#">Etsy Registry</a></li>
+                    <li><a href="#">Sitemap</a></li>
+                    <li><a href="#">Etsy Blog</a></li>
+                    <li><a href="#">Etsy United Kingdom</a></li>
+                    <li><a href="#">Etsy Germany</a></li>
+                    <li><a href="#">Etsy Canada</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col col-sell">
+                <h3>Sell</h3>
+                <ul>
+                    <li><a href="#">Sell on Etsy</a></li>
+                    <li><a href="#">Teams</a></li>
+                    <li><a href="#">Forums</a></li>
+                    <li><a href="#">Affiliates & Creators</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col col-about">
+                <h3>About</h3>
+                <ul>
+                    <li><a href="#">Etsy, Inc.</a></li>
+                    <li><a href="#">Policies</a></li>
+                    <li><a href="#">Investors</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Press</a></li>
+                    <li><a href="#">Impact</a></li>
+                    <li><a href="#">Legal notices</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col col-help">
+                <h3>Help</h3>
+                <ul>
+                    <li><a href="#">Help Centre</a></li>
+                    <li><a href="#">Privacy settings</a></li>
+                </ul>
+            </div>
+
+
+            <div class="footer-bottom-left">
+                <span>🇮🇳 India | English (IN) | ₹ (INR)</span>
+            </div>
+
+            <div class="footer-bottom-right">
+                <span>©️ 2024 Etsy, Inc.</span>
+                <a href="#">Terms of Use</a>
+                <a href="#">Privacy</a>
+                <a href="#">Interest-based ads</a>
+                <a href="#">Local Shops</a>
+                <a href="#">Regions</a>
+            </div>
+
+        </div>
+    </footer>
+</body>
+
+</html>
